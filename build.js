@@ -325,7 +325,7 @@ const llms = `# ${site.name}
 - Pricing: standard ${partner.name} rates, no extra fees; shown in the ${partner.name} app and on the charger screen
 - Payment: the ${partner.name} app (iPhone: ${partner.appIos}, Android: ${partner.appAndroid}), or a credit/debit card at the charger
 - Home charging: ${site.name} arranges Level 1 and Level 2 home charger installation on request
-- Fleets and businesses can arrange to charge company vehicles at the station
+- Fleets and businesses get discounted charging rates for company vehicles; the discount depends on fleet size and how often the vehicles charge
 - Charger support: ${site.phone} (${partner.name})
 - Vision: a future where no driver has to worry about where to charge
 - Mission: make charging easy for every electric vehicle, starting in Arlington, Texas
@@ -335,7 +335,7 @@ const llms = `# ${site.name}
 - [Find the station](${SITE_URL}/locations/): map, address and directions
 - [Pricing and payment](${SITE_URL}/pricing/)
 - [Home charging](${SITE_URL}/home-charging/): request a Level 1 or Level 2 installation
-- [For business](${SITE_URL}/business/): fleet and company charging
+- [For business](${SITE_URL}/business/): fleet discounts and company charging
 - [About](${SITE_URL}/about/)
 - [Blog](${SITE_URL}/blog/): EV charging guides
 ${posts.map((pp) => `- [${pp.meta.headline || pp.meta.title}](${SITE_URL}/blog/${pp.slug}/): ${pp.meta.description}`).join('\n')}
